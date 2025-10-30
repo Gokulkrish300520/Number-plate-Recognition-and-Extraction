@@ -11,7 +11,7 @@ mot_tracker = Sort()
 coco_model = YOLO('yolov8n.pt')
 license_plate_detector = YOLO('./license_plate_detector.pt')
 
-cap = cv2.VideoCapture('./sample.mp4')
+cap = cv2.VideoCapture('./Traffic.mp4')
 if not cap.isOpened():
     raise Exception("Could not open video file.")
 
